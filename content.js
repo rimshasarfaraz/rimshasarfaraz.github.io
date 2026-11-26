@@ -14,7 +14,7 @@ window.siteContent = {
     honorsHeading: "Selected Awards",
     cvHeading: "Curriculum vitae",
     publicationsHeading: "Publications",
-    talkTitle: "ACM CHI 2025 Paper Presentation",
+    talkTitle: "Understanding the Security Advice Mechanisms of Low Socioeconomic Pakistanis (ACM CHI 2025)",
     publicationYear: "2025",
     publicationVenue: "ACM CHI 2025",
     publicationAward: "Honourable Mention",
