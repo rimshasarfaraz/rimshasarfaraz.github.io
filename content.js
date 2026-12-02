@@ -2,6 +2,7 @@ window.siteContent = {
   text: {
     pageTitle: "Rimsha Sarfaraz",
     name: "Rimsha Sarfaraz",
+    pronouns: "she/her",
     pronunciation: "[rim-sha sir-fur-aaz]",
     aboutTab: "about",
     publicationsTab: "publications",
