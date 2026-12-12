@@ -39,7 +39,7 @@ window.siteContent = {
       <a href="https://www.lums.edu.pk/" target="_blank" rel="noopener">Lahore University of Management Sciences (LUMS)</a>
       where I was advised by <a href="https://www.ihsanqazi.com/home" target="_blank" rel="noopener">Dr. Ihsan Ayyub Qazi</a> & <a href="https://sites.google.com/view/ayeshaali/home?authuser=0" target="_blank" rel="noopener">Dr. Ayesha Ali</a>.
       I worked on META funded projects focused on digital literacy, particularly addressing misinformation and improving
-      people's ability to discern the truth. I also worked on low socioeconomic communities' experiences with technology, including their security and privacy challenges. I co-authored a <a href="https://dl.acm.org/doi/10.1145/3706598.3713297" target="_blank" rel="noopener">CHI 2025 paper</a> on the security advice mechanisms of low socioeconomic Pakistanis, which received an <em>Honourable Mention</em> award (top 5% papers).`,
+      people's ability to discern the truth. I also worked on low socioeconomic communities' experiences with technology, including their security and privacy challenges.`,
     biographyResearch: `<p class="home-bio">
       Overall, my research sits broadly within <em>human-centred security, privacy, and online safety</em>. I want to study technology-facilitated harms and how they affect people's experiences online and offline.
       I am also interested in the role of <em>technology policy and regulations</em> in preventing and responding to such harms. Across these areas, I am particularly interested in how <em>gender and sociocultural context</em> shape people's experiences of technology.
