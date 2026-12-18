@@ -493,6 +493,12 @@ a {
   font-weight: 600;
 }
 
+.pub-author-highlight {
+  text-decoration-color: #6c997e;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+
 .pub-contribution-note {
   white-space: normal;
 }

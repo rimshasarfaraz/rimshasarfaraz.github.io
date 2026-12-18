@@ -16,6 +16,10 @@ window.siteContent = {
     cvHeading: "Curriculum vitae",
     publicationsHeading: "Publications",
     talkTitle: "Understanding the Security Advice Mechanisms of Low Socioeconomic Pakistanis (ACM CHI 2025)",
+    publicationYear2027: "2027",
+    publicationVenue2027: "ACM CHI 2027",
+    publicationTitle2027:
+      "What Counts as Forgotten: Professional Visual Artists’ Perceptions of Machine Unlearning and the Right to Be Forgotten",
     publicationYear: "2025",
     publicationVenue: "ACM CHI 2025",
     publicationAward: "Honourable Mention",
@@ -28,7 +32,9 @@ window.siteContent = {
   html: {
     // Keep inline formatting and links in these rich-text values.
     publicationAuthors:
-      'Sumair Ijaz Hashmi*, <u>Rimsha Sarfaraz</u>*, Lea Gröber, Mobin Javed, Katharina Krombholz. <span class="pub-contribution-note">(* denotes equal contribution)</span>',
+      'S. I. Hashmi*, <strong><u class="pub-author-highlight">R. Sarfaraz</u></strong>*, L. Gröber, M. Javed, K. Krombholz. <span class="pub-contribution-note">(* denotes equal contribution)</span>',
+    publicationAuthors2027:
+      'A. Seo, J. K. Mathew, J. Kaur, <strong><u class="pub-author-highlight">R. Sarfaraz</u></strong>, D. Srivastav, L. Schönherr, V. Liao, J. Im',
     biographyCurrent: `I am a <strong>researcher</strong> at
       <a href="https://cispa.de/en" target="_blank" rel="noopener">CISPA Helmholtz Center for Information Security</a>. I am mentored by
       <a href="https://www.lgroeber.de/" target="_blank" rel="noopener">Dr. Lea Gröber</a>.
