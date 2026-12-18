@@ -7,7 +7,6 @@ window.siteContent = {
     aboutTab: "about",
     publicationsTab: "publications",
     talksTab: "talks",
-    cvTab: "cv",
     aboutHeading: "About",
     email: "rimsha.sarfaraz@cispa.de",
     scholar: "Google Scholar",
